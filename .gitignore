@@ -1,6 +1,5 @@
 node_modules/
 *.db
-.env
 dist/
 
 # Nested repo clone (accidental duplicate)
@@ -29,3 +28,4 @@ backend/src/__tests__/tmp/
 # Developer notes
 vrickish.md
 somzilla.md
+config.bat
